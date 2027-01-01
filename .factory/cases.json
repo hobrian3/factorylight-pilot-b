@@ -1,0 +1,1 @@
+[{"input":49.99,"expected":5},{"input":50,"expected":0},{"input":50.01,"expected":0}]
