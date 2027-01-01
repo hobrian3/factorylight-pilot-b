@@ -1,0 +1,25 @@
+# hobrian3/factorylight-pilot-b — documentation reports only.
+version = 2
+mode = "report"
+base = "main"
+factorylight_sha = "1f3f2636f5f88925c73e2a7e299c860ba6990323"
+controller = "factorylight-pilot-b"
+gh_login = "hobrian3"
+gh_user_id = 12450648
+workflow_id = 476330667
+check_name = "verify / FactoryLight acceptance"
+actions_app_id = 15368
+ownership_confirmed = true
+sources = ["ordinary"]
+reserved_prs = []
+auto_paths = ["docs/shipping.md"]
+manual_paths = ["docs/internal/**"]
+hold_labels = ["manual"]
+max_files = 1
+max_changed_lines = 2
+
+native_checks = { "Application CI" = ".github/workflows/native.yml" }
+
+[native_workflows]
+# Reviewed native workflow SHA-256.
+".github/workflows/native.yml" = "4e8e47a9578ce65684e5e5db4b10cfd920d547deb22b3623981824979152aa54"
