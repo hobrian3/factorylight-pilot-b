@@ -3,7 +3,7 @@ import sys
 
 
 def fee(total):
-    return 0 if total >= 50 else 5
+    return 0 if total >= 50.00 else 5
 
 
 if __name__ == '__main__':
