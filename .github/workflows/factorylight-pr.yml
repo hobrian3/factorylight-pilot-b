@@ -1,0 +1,9 @@
+name: FactoryLight PR
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, edited]
+permissions:
+  contents: read
+jobs:
+  verify:
+    uses: hobrian3/factorylight/.github/workflows/verify-downstream.yml@1f3f2636f5f88925c73e2a7e299c860ba6990323
