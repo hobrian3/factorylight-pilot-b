@@ -1,7 +1,7 @@
 version = 3
 mode = "report"
 base = "main"
-factorylight_sha = "cb30890b40140c3ccf575452e93ea8602f915b9e"
+factorylight_sha = "ed6d53290c2056a6e6fdadaf172d3b7ac3ffefc3"
 auto_paths = ["src/shipping.py"]
 trusted_authors = [12450648]
 native_workflows = {".github/workflows/native.yml" = "4e8e47a9578ce65684e5e5db4b10cfd920d547deb22b3623981824979152aa54"} # Local SHA-256 inventory, not check approval
