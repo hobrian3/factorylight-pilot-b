@@ -6,4 +6,4 @@ permissions:
   contents: read
 jobs:
   verify:
-    uses: hobrian3/factorylight/.github/workflows/verify-downstream.yml@1f3f2636f5f88925c73e2a7e299c860ba6990323
+    uses: hobrian3/factorylight/.github/workflows/verify-downstream.yml@ed6d53290c2056a6e6fdadaf172d3b7ac3ffefc3
